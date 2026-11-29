@@ -1,0 +1,9 @@
+[submodule "mapf-cbs-core"]
+	path = mapf-cbs-core
+	url = https://github.com/Lorcelmao/mapf-cbs-core.git
+[submodule "BTL-GTNC-TTrang"]
+	path = BTL-GTNC-TTrang
+	url = https://github.com/truongphat2307/BTL-GTNC-TTrang.git
+[submodule "multi_agent_path"]
+	path = multi_agent_path
+	url = https://github.com/er1608/multi_agent_path.git
