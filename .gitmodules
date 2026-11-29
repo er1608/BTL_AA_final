@@ -7,3 +7,6 @@
 [submodule "multi_agent_path"]
 	path = multi_agent_path
 	url = https://github.com/er1608/multi_agent_path.git
+[submodule "TV2_GTNC_TTrang"]
+	path = TV2_GTNC_TTrang
+	url = https://github.com/khanhttq2511/TV2_GTNC_TTrang.git
